@@ -1,6 +1,15 @@
+> [!CAUTION]
+> ## ⚠️ This is a legacy repository. It is deprecated.
+>
+> 🚫 **Do not start new projects with `stream-chat-android-ai`.**
+>
+> ✅ **Use the AI artifacts of [`stream-chat-android`](https://github.com/GetStream/stream-chat-android) instead.** The AI components now ship with the Stream Chat Android SDK, and new work happens there.
+>
+> 🔁 **Already using `stream-chat-android-ai`?** Keep the `io.getstream:stream-chat-android-ai-compose` and `io.getstream:stream-chat-android-ai-ondevice` dependencies and set their version to a Stream Chat Android release, 7.15.0 or newer. The [docs](https://getstream.io/chat/docs/sdk/android/ai-integrations/overview/) describe the current API.
+
 ![Integrating Stream Chat with AI](/assets/repo_cover.png)
 
-# AI components for [Stream Android Chat SDK](https://getstream.io/tutorials/android-chat/)
+# Legacy AI components for [Stream Android Chat SDK](https://getstream.io/tutorials/android-chat/)
 
 <p align="center">
   <a href="https://github.com/GetStream/stream-chat-android-ai/actions/workflows/ci.yml">
@@ -23,7 +32,7 @@
 
 </div>
 
-This official repository for Stream Chat's UI components is designed specifically for AI-first
+This legacy repository for Stream Chat's UI components is designed specifically for AI-first
 applications written in Jetpack Compose. When paired with our real-time [Chat API](https://getstream.io/chat/), it makes
 integrating with and rendering responses from LLM providers such as ChatGPT, Gemini, Anthropic or
 any custom backend easier by providing rich out-of-the-box components able to render Markdown,
@@ -51,9 +60,9 @@ waveform visualization, automatic permission handling, and customizable UI compo
 This repository also includes a sample app that demonstrates how to use these components in a
 AI chat application.
 
-Our team plans to keep iterating and adding more components over time. If there's a component
-you use every day in your apps and would like to see added, please open an issue and we will try
-to add it 😎.
+New components are added to the AI artifacts of
+[`stream-chat-android`](https://github.com/GetStream/stream-chat-android). If there's a component
+you would like to see, please open an issue there.
 
 ## 📦 Installation
 
